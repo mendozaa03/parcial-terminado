@@ -1,0 +1,34 @@
+{
+    "1": {
+        "saldo en dolares": 999994.85,
+        "saldo en peso colombiano": 3999979400.0,
+        "portafolio": {
+            "A": 9.0
+        },
+        "historial": [
+            {
+                "tipo": "venta",
+                "simbolo de compra": "QNT",
+                "cantidad comprada o vendida": 9.0,
+                "precio unitario": 114.42,
+                "total dolares": 1029.78
+            }
+        ]
+    },
+    "2": {
+        "saldo en dolares": 149994.45,
+        "saldo en peso colombiano": 599977800.0,
+        "portafolio": {
+            "WLD": 5.0
+        },
+        "historial": [
+            {
+                "tipo": "venta",
+                "simbolo de compra": "QNT",
+                "cantidad comprada o vendida": 9.0,
+                "precio unitario": 114.42,
+                "total dolares": 1029.78
+            }
+        ]
+    }
+}

@@ -1,0 +1,72 @@
+[
+    {
+        "usuario_id": 1,
+        "tipo": "compra",
+        "simbolo": "A",
+        "cantidad": 9,
+        "precio_unitario": 0.572166
+    },
+    {
+        "usuario_id": 2,
+        "tipo": "venta",
+        "simbolo": "TON",
+        "cantidad": 4,
+        "precio_unitario": 3.55
+    },
+    {
+        "usuario_id": 1,
+        "tipo": "venta",
+        "simbolo": "WBETH",
+        "cantidad": 4,
+        "precio_unitario": 5069.16
+    },
+    {
+        "usuario_id": 1,
+        "tipo": "venta",
+        "simbolo": "WETH",
+        "cantidad": 1,
+        "precio_unitario": 4742.5
+    },
+    {
+        "usuario_id": 2,
+        "tipo": "compra",
+        "simbolo": "WLD",
+        "cantidad": 5,
+        "precio_unitario": 1.11
+    },
+    {
+        "usuario_id": 1,
+        "tipo": "venta",
+        "simbolo": "ONDO",
+        "cantidad": 9,
+        "precio_unitario": 1.07
+    },
+    {
+        "usuario_id": 2,
+        "tipo": "venta",
+        "simbolo": "KAS",
+        "cantidad": 10,
+        "precio_unitario": 0.098781
+    },
+    {
+        "usuario_id": 2,
+        "tipo": "venta",
+        "simbolo": "DOGE",
+        "cantidad": 7,
+        "precio_unitario": 0.244089
+    },
+    {
+        "usuario_id": 1,
+        "tipo": "venta",
+        "simbolo": "XRP",
+        "cantidad": 7,
+        "precio_unitario": 3.29
+    },
+    {
+        "usuario_id": 2,
+        "tipo": "venta",
+        "simbolo": "QNT",
+        "cantidad": 9,
+        "precio_unitario": 114.42
+    }
+]

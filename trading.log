@@ -1,0 +1,16 @@
+2025-08-13 20:02:58,406 - INFO - API: Obtenidas 100 criptomonedas
+2025-08-13 20:02:58,423 - INFO - Historial guardado en historial.json
+2025-08-13 20:02:58,423 - INFO - Usuario juan: +9.0 A
+2025-08-13 20:02:58,423 - INFO - Transaccion exitosa: compra A
+2025-08-13 20:02:58,423 - WARNING - Transaccion invalida: fondos insuficientes
+2025-08-13 20:02:58,424 - WARNING - Transaccion invalida: fondos insuficientes
+2025-08-13 20:02:58,424 - WARNING - Transaccion invalida: fondos insuficientes
+2025-08-13 20:02:58,424 - INFO - Usuario matias: +5.0 WLD
+2025-08-13 20:02:58,424 - INFO - Transaccion exitosa: compra WLD
+2025-08-13 20:02:58,424 - WARNING - Transaccion invalida: fondos insuficientes
+2025-08-13 20:02:58,424 - WARNING - Transaccion invalida: fondos insuficientes
+2025-08-13 20:02:58,424 - WARNING - Transaccion invalida: fondos insuficientes
+2025-08-13 20:02:58,425 - WARNING - Transaccion invalida: fondos insuficientes
+2025-08-13 20:02:58,425 - WARNING - Transaccion invalida: fondos insuficientes
+2025-08-13 20:02:58,425 - INFO - Procesadas 2 transacciones exitosas, 8 fallidas
+2025-08-13 20:02:58,426 - INFO - Reporte guardado en reporte.json
